@@ -202,3 +202,6 @@ and could able to contribute my best to the team
 -> I have also participated in decom resources in prd environments by analyzing multiple dependencies to minimize the blast radius before we completely shut down the resources
 
 -> I participated in onboarding the application to Akamai in prod environments and successfully completed it
+
+-> I also participated in DR activities helping the application teams to failover to DR environment, validate the functionality and failback thus helping the organization to have the
+minimal impact during regional failures
