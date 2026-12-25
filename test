@@ -199,3 +199,6 @@ cost optimizations or further enhancements to the existing functionality
 -> With no major KT, I tried to understand the process by following the WIKI like how deployments are happening, connection between Ansible platform, jenkins and AWS infrastructure 
 and could able to contribute my best to the team
 
+-> I have also participated in decom resources in prd environments by analyzing multiple dependencies to minimize the blast radius before we completely shut down the resources
+
+-> I participated in onboarding the application to Akamai in prod environments and successfully completed it
