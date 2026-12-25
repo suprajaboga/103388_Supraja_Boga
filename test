@@ -1,0 +1,201 @@
+I have joined the company in August and now I need to submit my Full Year Performance story for my hike and bonus. I'll explain the work I have done and I have set of questions to answer. 
+So, according to my work give me the answers to all questions in an effective way. First, I'll give you the reference how to give the answer. So, accordingly give answers to all questions
+
+============================================================================================================================================================================================
+
+Reference question & answers
+-----------------------------
+Question: What specific business results have you achieved in your role over the past year, and how did your contributions help drive them?
+
+
+1: Modernized Equites Platform by Eliminating Active Directory Dependency and Adopting Containerized, AI-Ready Architecture
+
+What I Did
+•	Designed and implemented a container-based ECS platform using Terraform, re-architecting the legacy Windows EC2 model to remove Active Directory dependency across Equities applications
+•	Extended the same containerized platform to support an AI-powered Chatbot application, ensuring consistent deployment, scaling, security, and governance
+•	Built end-to-end GitLab CI/CD pipelines and designed the platform with multi-region disaster recovery and failover readiness
+
+Technical Benefits
+•	Eliminated AD and domain-join dependencies, reducing infrastructure boot and readiness time from ~45 minutes to ~5 minutes
+•	Adopted an immutable container-based deployment strategy with strict versioning, eliminating configuration drift and guaranteeing repeatable deployments across environments, including AI workloads.
+•	Strengthened security and resilience by isolating workloads within private networks, enforcing controlled access boundaries, and leveraging container orchestration to enable automated scaling, rapid rollback, and reliable recovery.
+Business Impact
+•	Achieved ~20% infrastructure cost reduction by eliminating dedicated, always-on domain-joined EC2 instances and moving to a shared, containerized execution model
+•	Improved developer velocity and time-to-market by enabling local development and accelerating delivery of new capabilities, including AI-driven chatbot functionality
+•	Reduced operational risk and long-term maintenance overhead by removing legacy dependencies and delivering a scalable, resilient, and AI-ready platform aligned with enterprise modernization goals
+
+Question: How have you collaborated across functions and/or teamed with others?
+(Consider how you’ve elevated shared goals across teams, functions, and customers, co-created solutions, championed an enterprise mindset; and fostered transparency, alignment, and accountability.)
+
+Partnered Closely with Engineering, QA, DBA and TechOps to Enable Reliable Delivery
+•	Worked hand-in-hand with development, QA, and TechOps teams to unblock releases, align deployment timelines, and resolve DevOps dependencies
+•	Acted as a single point of coordination during critical production deployments and DR activities, ensuring clarity of roles and responsibilities
+•	Enabled teams to focus on feature delivery by proactively owning infrastructure, CI/CD, and operational concerns
+
+Co-Created Scalable Solutions with Teams Through Shared Ownership
+•	Collaborated with multiple application teams during the AD dependency removal initiative, aligning architecture decisions with developer productivity and cost goals
+•	Designed self-service CI/CD and scheduling solutions, allowing teams to independently manage deployments and infrastructure schedules without constant DevOps involvement
+•	Partnered with QA teams to modernize TAG and testing infrastructure, ensuring platform stability while meeting enterprise security standards
+
+Championed an Enterprise Mindset During Large-Scale Transformations
+•	Led cross-team coordination for the migration of 600+ repositories from GitLab to GitHub, aligning developers, QA to a common execution plan
+•	Balanced enterprise standardization goals with team-level needs by preserving existing CI/CD workflows through controlled mirroring and pipeline validation
+•	Ensured access management, tooling integrations, and build systems were aligned before and after migration to avoid productivity regressions
+
+Fostered Transparency, Alignment, and Audit Readiness
+•	Maintained clear communication during production DR exercises, sharing status, risks, and progress in real time to keep stakeholders aligned.
+•	Produced detailed security and compliance documentation during Project Concord, to provide evidence and meet SOC requirements.
+•	Ensured planned and well-communicated Password rotations across environments, avoiding last-minute disruptions.
+
+Overall Impact
+Through consistent cross-functional collaboration, I helped align teams around shared goals, reduced operational friction, improved transparency during critical initiatives, and delivered scalable solutions that balanced team autonomy with enterprise governance. This approach strengthened trust across functions and enabled faster, safer, and more predictable delivery.
+
+
+Question: How have you demonstrated critical thinking and problem solving?
+(Consider how you’ve framed problems clearly, prioritized thoughtfully, taken smart risks, and resolved issues with speed, innovation, urgency, and sound judgment—especially in ambiguous or rapidly evolving contexts.)
+
+Reframed Legacy Constraints into Scalable, Future-Ready Solutions
+•	Identified issues in Legacy Infrastructure as both a cost and productivity bottleneck rather than just an infrastructure limitation
+•	Balanced modernization with risk by incrementally validating deployments across environments before production rollout
+
+Made Time-Critical Decisions Under High Operational Pressure
+•	Led production Disaster Recovery executions with strict RTO (≤ 60 minutes) and SOC compliance requirements
+•	Operated with limited documentation and incomplete information, rapidly building domain knowledge to execute reliable database and application failover
+•	Prioritized system availability and customer impact, while introducing logging and validation mechanisms to reduce execution risk in real time
+
+Demonstrated Rapid Problem Solving During a Large-Scale Security Incident
+•	Quickly assessed overall exposure in Equities, Issuer View and EDD, during the Shai-Hulud 2.0 npm supply-chain attack by identifying all CI/CD pipelines and repositories prioritizing those with production impact and external dependencies
+•	Made a decisive shift to deterministic dependency management by enforcing npm ci pinning dependency versions and eliminating floating ranges to prevent ingestion of compromised packages.
+•	Implemented immediate CI/CD hardening controls - including disabling post-install scripts and restricting upgrades to packages released after the incident window - balancing speed of mitigation with platform stability.
+
+Solved Cost and Efficiency Problems Through Automation and Design Thinking
+•	Analysed infrastructure usage patterns and identified idle runtime as a major cost driver
+•	Implemented a tag-based, automated instance scheduling solution, balancing cost savings with business flexibility
+•	Designed self-service controls so teams could adjust schedules without introducing governance gaps or operational risk
+
+Applied Deep Technical Judgment in Poorly Documented Systems
+•	Migrated critical TAG infrastructure to hardened SPGI images despite limited knowledge transfer and legacy tooling constraints
+•	Methodically tested 16 AMI variants, trading speed for correctness where stability and security were non-negotiable
+•	Chose a solution that optimized for long-term security, reuse, and multi-team compatibility, not just immediate success
+Continuously Improved Systems Through Feedback and Iteration
+•	Treated BAU issues and production feedback as opportunities to simplify processes, harden infrastructure, and reduce operational friction
+•	Refined DR workflows, deployment pipelines, and security practices based on lessons learned from real incidents and exercises
+•	Balanced innovation with caution, introducing change incrementally while maintaining production stability
+
+Applied Analytical Thinking in GitHub Actions Hackathon
+•	Recognized that CI/CD inefficiencies were often invisible but costly at scale
+•	Framed the problem around execution time, frequency, and resource consumption, not just failures.
+•	Prioritized optimization opportunities with the highest cost and productivity impact and designed the optimizer to surface actionable insights, not just raw metrics.
+
+Overall Impact
+Across initiatives, I consistently approached problems by clearly framing root causes, prioritizing outcomes over tools, and making informed trade-offs under uncertainty. This enabled faster resolution of critical issues, reduced operational risk, and delivered scalable, enterprise-aligned solutions - even in high-pressure, rapidly evolving environments.
+
+
+Question: How have you embraced a growth mindset in your work?
+(Consider your openness to feedback, commitment to continuous learning and experimentation, ability to demonstrate resilience, comfort with ambiguity, and how you’ve grown through change while supporting others to do the same.)
+
+Consistently Sought Growth by Stepping Outside My Comfort Zone
+•	Worked on high-complexity initiatives such as AD dependency removal, large-scale GitHub migration, production DR execution, and hardened AMI adoption - areas with limited documentation and high blast radius
+•	Transitioned across multiple architectural paradigms (Windows EC2 → ECS containers, server-based → serverless, legacy AMIs → hardened enterprise images), expanding both technical breadth and design thinking
+•	Used each initiative as an opportunity to deepen understanding of security, resilience, cost optimization, and enterprise governance
+
+Learnt Rapidly in Ambiguous and Poorly Documented Environments
+•	Built deep domain knowledge for database failover and DR execution with minimal prior guidance, ensuring production recovery within strict RTO and SOC constraints
+•	Evaluated and validated 16 AMI versions during TAG infrastructure migration to identify a stable, secure baseline - balancing experimentation with production safety
+•	Adapted quickly during the GitHub migration by anticipating unknowns such as pipeline breakage, and access gaps, and addressing them proactively
+Applied Feedback and Learnings to Continuously Improve Outcomes
+•	Used lessons learned from production deployments and DR exercises to refine runbooks, logging, and execution workflows
+•	Improved CI/CD pipelines, infrastructure patterns, and security practices iteratively based on feedback from development, QA, and TechOps teams
+•	Strengthened governance and compliance practices using actionable documentation and operational improvements (Project Concord)
+
+Maintained Resilience and Composure During High-Pressure Events
+•	Stayed calm and focused during time-critical production deployments and DR activities, enabling clear communication and effective collaboration
+•	Treated incidents and failures as opportunities to strengthen systems rather than assign blame
+•	Introduced additional observability, validation steps, and safeguards to reduce risk in future executions
+
+Grew While Actively Supporting Others
+•	Enabled teams through self-service platforms (CI/CD pipelines, instance scheduling, containerized environments), reducing reliance on manual DevOps intervention
+•	Shared knowledge through documentation, walkthroughs, and process clarity, improving team confidence and efficiency
+•	Asked clarifying questions early, sought help when needed, and consistently offered support to unblock others
+
+Overall Impact
+By intentionally embracing complexity, learning through ambiguity, applying feedback, and remaining resilient under pressure, I’ve grown into a more effective senior engineer while helping the organization modernize platforms, reduce risk, and operate with greater confidence and maturity.
+
+
+Question: What can you do to continue to grow and develop in the next year, what are you ready for next, and what do you need to get there?
+
+Continuing to Grow Through Broader Technical and Strategic Ownership
+
+In the coming year, I want to continue growing by expanding my focus from executing complex initiatives to shaping platform strategy and standards at a broader organizational level. Based on my experience and learnings this year, I am ready to take on work that influences multiple teams and long-term architectural direction, not just individual projects.
+
+What I’m Ready for Next
+I’m ready to:
+•	Own end-to-end platform or domain-level responsibilities, such as deployment frameworks, resilience standards, or cloud modernization initiatives
+•	Lead cross-team technical decisions, balancing security, cost, reliability, and developer productivity
+•	Act as a technical mentor and reviewer, helping teams adopt scalable, compliant DevOps patterns
+•	Contribute earlier to the design phase, influencing architecture rather than only execution
+
+How I Plan to Get There
+To support this growth, I plan to:
+•	Continue deepening my expertise in cloud architecture, resilience engineering, and security-first design
+•	Invest more time in design documentation, architectural reviews, and knowledge sharing
+•	Proactively identify opportunities where standardization or platform thinking can reduce duplication and risk across teams
+•	Strengthen my ability to translate technical decisions into clear business and risk trade-offs
+
+What I Need to Enable This Growth
+To be most effective, I would benefit from:
+•	Early involvement in strategic or architectural discussions, especially for cross-team initiatives
+•	Regular feedback on decision-making and influence, not just delivery outcomes
+•	Opportunities to lead initiatives with broader scope, even if they carry ambiguity or higher ownership
+
+Overall Intent
+My goal is to grow from being a strong executor of complex initiatives to a trusted technical leader who shapes platforms, raises engineering standards, and enables teams to move faster with confidence and safety.
+
+============================================================================================================================================================================================
+
+Actual questions
+----------------
+1) Reflecting on your goals, what specific business results have you achieved in your role over the past year, and how did your contributions help drive them? (Consider your ability to deliver meaningful, measurable outcomes that align with enterprise-wide and personal goals, prioritize customer centricity, and create value for teams and the organization.)
+
+2) For which goal(s) was there a gap between the outcome you aimed for and what you achieved? What contributed to that gap, and what would you change in your approach?​ (Consider your ability to navigate shifting priorities or resource constraints, mitigate execution barriers that impacted your results, and adapt your approach to maintain alignment with key objectives.)
+
+3) How have you collaborated, solved problems, and supported others to get work done across your team? (Consider your ability to build high-trust partnerships, co-create solutions that foster buy-in and collective commitment, and proactively share insights to close information gaps and enable team success.)
+
+4) Where would a different approach with others have produced a better outcome, and what would you do differently next time? (Consider your ability to identify collaboration friction points, receive and apply constructive feedback to adapt your working style, and manage diverse stakeholder needs to build stronger collective alignment moving forward.)
+
+5) How have I demonstrated People Leadership? (Consider how I have inspired, guided, and developed talent—whether through direct reports or project teams—by emphasizing coaching, feedback, inclusive team-building, and clarity of vision, while modeling behaviors that drive performance and empower others to lead.)
+
+Development Areas
+-----------------
+What can you do to continue to grow and develop in the next year, what are you ready for next, and what do you need to get there?
+
+Goals (Optional)
+----------------
+This section is optional. If you documented your Goals in Workday throughout the year, you may add them here. Click “Add” and then select them from the “Add Existing” dropdown. If you documented them outside Workday, you may also add them here now. To do so, leave the dropdown blank and type them in.
+
+Overall
+-------
+This section is optional. Here you can add any comments that support your FYPS.
+
+============================================================================================================================================================================================
+
+The work I have done in the past 5 months:
+
+-> Our team introduced Route53 profile concept and currently it's in POC phase, one of the members in our team has done it manually and I'm automating it with terraform. So, we will create
+separate Route53 profiles for prd and non-prd and share it accordingly with prd and non-prd accounts. Along with this, we need to create endpoints, resolver rules through IAC. I setup the
+basic infra and created the profile and shared it with the non-prod account and demoed this piece to my manager and I got good feedback and they asked me to proceed with next steps. 
+Currently, I'm working on that
+
+-> We have Cloud Optimizer application, which is a comprehensive solution for scheduling and managing cloud resources that consists of an Angular-based frontend and a Node.js backend with
+worker processes for executing scheduled tasks. So, this was completely developed by my team and I have no idea on this but still I'm trying to understand the codebase and looking for any
+cost optimizations or further enhancements to the existing functionality
+
+-> I have actively participated in prd deployments and helped the teams in successful deployments by parallely coordinating with multiple teams
+
+-> I respond immediately for whatever the queries the application team has and also received kudos from app team for helping them on time
+
+-> I have been a point of contact for few people in different applications by helping them in deployments whenever they needed
+
+-> With no major KT, I tried to understand the process by following the WIKI like how deployments are happening, connection between Ansible platform, jenkins and AWS infrastructure 
+and could able to contribute my best to the team
+
