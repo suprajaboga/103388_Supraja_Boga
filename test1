@@ -1,0 +1,361 @@
+I have included the additional points about production resource decommissioning and Akamai onboarding. I've also made sure that each achievement has a primary place rather than repeating the same example across multiple questions.
+
+The answers below are written in a professional performance-review tone, with emphasis on ownership, business impact, technical contribution, and growth. Since you joined in August, the wording reflects your actual contribution during your time with the organization rather than implying a full 12 months of service.
+
+### 1\. What specific business results have you achieved in your role over the past year, and how did your contributions help drive them?
+
+### 1\. Advanced Infrastructure Automation Through Terraform-Based Route 53 Profile Implementation
+
+What I Did
+
+* Took ownership of automating the team's newly introduced Route 53 Profile concept using Terraform, building upon the initial manual POC implementation.
+
+* Designed and implemented the foundational infrastructure, successfully creating a Route 53 Profile and sharing it with the non-production AWS account.
+
+* Started working towards separate Route 53 Profiles for production and non-production environments, ensuring appropriate resource sharing across respective accounts.
+
+* Initiated the automation of associated Route 53 resolver endpoints and resolver rules through Infrastructure as Code.
+
+* Demonstrated the initial implementation to my manager, received positive feedback, and was encouraged to proceed with the remaining implementation.
+
+Technical Benefits
+
+* Established a Terraform-based approach for managing Route 53 Profiles and associated networking components.
+
+* Reduced dependency on manual infrastructure provisioning and introduced consistency through Infrastructure as Code.
+
+* Established a foundation for repeatable, maintainable, and scalable DNS infrastructure management.
+
+Business Impact
+
+* Contributed towards standardizing DNS infrastructure management across production and non-production environments.
+
+* Reduced the potential for manual configuration errors and simplified future infrastructure changes.
+
+* Supported the team's broader infrastructure automation and multi-account standardization objectives.
+
+### 2\. Successfully Enabled Production Application Onboarding to Akamai
+
+What I Did
+
+* Actively participated in onboarding an application to Akamai in production environments.
+
+* Worked with the relevant teams to complete the onboarding activities and address the associated requirements.
+
+* Contributed to successfully completing the production onboarding process.
+
+Business Impact
+
+* Supported the successful adoption of Akamai for the application in production.
+
+* Helped enable the application to leverage the organization's Akamai platform capabilities.
+
+* Contributed to the team's objective of implementing and supporting enterprise-level application infrastructure requirements.
+
+### 3\. Supported Production Resource Decommissioning Through Dependency Analysis
+
+What I Did
+
+* Participated in production resource decommissioning activities by analyzing existing infrastructure resources and their dependencies before shutdown.
+
+* Evaluated interconnected dependencies to understand potential downstream impacts and identify risks associated with resource removal.
+
+* Contributed to assessing the potential blast radius before proceeding with resource decommissioning.
+
+Business Impact
+
+* Helped minimize the risk of unintended application or infrastructure disruptions during production cleanup activities.
+
+* Supported safer resource decommissioning through dependency-driven analysis rather than directly shutting down resources.
+
+* Contributed towards infrastructure cleanup and operational efficiency while prioritizing production stability.
+
+### 4\. Strengthened Production Delivery Through Active Deployment Support
+
+What I Did
+
+* Actively participated in production deployments, coordinating with multiple application and supporting teams to ensure smooth execution.
+
+* Provided timely assistance in resolving deployment-related queries and addressing operational dependencies.
+
+* Became a reliable point of contact for individuals across different applications who required deployment support.
+
+* Consistently responded to application team requests and helped resolve their concerns in a timely manner.
+
+Business Impact
+
+* Supported successful production deployments by helping teams address technical blockers and operational dependencies.
+
+* Improved coordination between application and infrastructure teams.
+
+* Reduced delays caused by unresolved deployment-related queries through responsive support.
+
+* Built positive working relationships with application teams, receiving kudos for timely assistance and support.
+
+Overall Impact
+
+Since joining in August, I have contributed across infrastructure automation, production application onboarding, resource decommissioning, and deployment operations. Alongside supporting critical production activities, I have taken ownership of the Route 53 automation initiative and established a foundation for further infrastructure standardization. My focus has been on delivering reliable outcomes, minimizing operational risks, and supporting the team's broader engineering objectives.
+
+### 2\. For which goal(s) was there a gap between the outcome you aimed for and what you achieved? What contributed to that gap, and what would you change in your approach?
+
+### 1\. Completing the Route 53 Profile Automation Beyond the Initial POC
+
+* My objective was to automate the complete Route 53 Profile implementation, including profile creation, cross-account sharing, resolver endpoints, and resolver rules through Terraform.
+
+* I successfully completed the foundational infrastructure, created the profile, shared it with the non-production account, and demonstrated the implementation to my manager.
+
+* However, the complete implementation, including the remaining networking components and broader environment rollout, is still in progress.
+
+What Contributed to the Gap
+
+* The initiative was introduced as a POC, requiring additional understanding of the existing DNS architecture, cross-account dependencies, and networking components.
+
+* The implementation involved translating an existing manual setup into a reusable and maintainable Infrastructure as Code solution.
+
+What I Would Do Differently
+
+* Break down the implementation into smaller milestones with clearly defined deliverables.
+
+* Identify architectural dependencies and integration requirements earlier.
+
+* Establish regular validation checkpoints to track progress and address challenges proactively.
+
+### 2\. Translating Cloud Optimizer Exploration into Tangible Enhancements
+
+* I started exploring the existing Cloud Optimizer application to understand its architecture and identify potential cost optimization and functional enhancement opportunities.
+
+* Although I have made progress in understanding the application and its components, I have not yet translated this exploration into implemented enhancements or measurable cost savings.
+
+What Contributed to the Gap
+
+* The application was developed by the team before my involvement, and I initially had limited familiarity with its architecture and codebase.
+
+* Understanding the Angular frontend, Node.js backend, worker processes, and existing scheduling mechanisms required additional learning.
+
+* Operational responsibilities and production deployment support also required consistent attention.
+
+What I Would Do Differently
+
+* Allocate focused time to understand the application architecture and its existing capabilities.
+
+* Collaborate more closely with the original developers to identify improvement opportunities.
+
+* Prioritize enhancements based on expected business value and implementation complexity.
+
+* Move from exploration to implementation by identifying smaller, measurable improvement opportunities.
+
+Overall Reflection
+
+As I joined in August, an important part of my initial effort was dedicated to understanding the existing environment, deployment processes, and infrastructure dependencies with limited formal KT. While I was able to adapt and contribute to ongoing activities, some longer-term initiatives are still progressing. Going forward, I want to improve how I balance operational responsibilities with strategic engineering work by defining clearer milestones, prioritizing effectively, and driving initiatives through to measurable outcomes.
+
+### 3\. How have you collaborated, solved problems, and supported others to get work done across your team?
+
+### Built Strong Partnerships with Application Teams Through Responsive Support
+
+* Actively supported application teams during production deployments by coordinating with multiple stakeholders and helping resolve deployment-related dependencies.
+
+* Responded promptly to application team queries, ensuring technical blockers received timely attention.
+
+* Became a point of contact for individuals across different applications who required assistance with deployment activities.
+
+* Built positive working relationships with application teams through consistent availability, ownership, and responsiveness.
+
+### Collaborated Across Teams to Complete Critical Production Activities
+
+* Worked with relevant teams during production application onboarding to Akamai, contributing to the successful completion of the onboarding activities.
+
+* Coordinated with multiple stakeholders during production resource decommissioning, helping analyze dependencies and potential downstream impacts.
+
+* Supported production deployments by maintaining communication across teams and helping ensure smooth execution.
+
+### Took Initiative in Infrastructure Automation and Solution Development
+
+* Independently took ownership of converting the manual Route 53 Profile POC into a Terraform-based implementation.
+
+* Built the initial infrastructure and demonstrated the implementation to my manager to obtain feedback and align on the next steps.
+
+* Used the feedback received to continue progressing towards the broader implementation requirements.
+
+### Proactively Bridged Knowledge Gaps Through Independent Learning
+
+* With limited formal KT, independently explored internal WIKI documentation to understand existing deployment workflows.
+
+* Developed an understanding of how Ansible, Jenkins, and AWS infrastructure interact within the deployment lifecycle.
+
+* Applied this knowledge to participate in production activities and support application teams without depending extensively on handholding.
+
+Overall Impact
+
+I have focused on building trust through responsiveness, accountability, and shared ownership. By actively supporting application teams, coordinating production activities, and taking initiative in infrastructure automation, I have helped reduce operational friction and contributed to smoother execution across the team.
+
+### 4\. Where would a different approach with others have produced a better outcome, and what would you do differently next time?
+
+### Strengthening Early Alignment During Infrastructure Initiatives
+
+* During the initial stages of the Route 53 Profile implementation, more structured discussions around the complete architecture, dependencies, and implementation expectations could have helped establish a clearer roadmap.
+
+* While I successfully completed the foundational POC and received positive feedback, earlier alignment on the remaining components could have helped streamline the subsequent implementation.
+
+What I Would Do Differently
+
+* Involve relevant stakeholders earlier to understand architectural expectations and dependencies.
+
+* Define implementation milestones and validation criteria before starting individual components.
+
+* Seek feedback at earlier stages to minimize rework and improve execution efficiency.
+
+### Improving Knowledge Sharing and Technical Alignment
+
+* Since I joined with limited formal KT, I primarily relied on WIKI documentation and independent exploration to understand the deployment processes and infrastructure.
+
+* Although this helped me become productive independently, structured knowledge-sharing sessions with experienced team members could have accelerated my understanding of certain application-specific workflows.
+
+What I Would Do Differently
+
+* Proactively arrange focused knowledge-sharing sessions with experienced team members and application owners.
+
+* Clarify complex infrastructure and deployment dependencies earlier.
+
+* Document important learnings and share them with the team to improve knowledge accessibility.
+
+### Increasing Collaboration During Application Enhancement Exploration
+
+* While exploring Cloud Optimizer, I initially focused on understanding the existing codebase and functionality.
+
+* Earlier discussions with the developers who built the application could have helped me understand existing architectural decisions, limitations, and potential enhancement areas more efficiently.
+
+What I Would Do Differently
+
+* Engage application owners early to understand the business objectives and technical design.
+
+* Collaboratively identify and prioritize improvement opportunities.
+
+* Align proposed enhancements with team priorities and expected business outcomes.
+
+Overall Reflection
+
+I recognize that effective collaboration involves more than providing support when requested. Early alignment, proactive communication, and leveraging collective technical knowledge can significantly improve execution. Going forward, I want to strengthen these areas to make collaboration more efficient and deliver better outcomes across teams.
+
+### 5\. How have I demonstrated People Leadership?
+
+### Demonstrated Ownership and Accountability Through Actions
+
+* Took initiative to understand unfamiliar technical areas and contribute to ongoing team initiatives without depending extensively on others.
+
+* Proactively stepped into production deployment and operational support activities whenever assistance was required.
+
+* Demonstrated accountability by taking ownership of requests and following through to help teams achieve their objectives.
+
+### Built Trust and Reliability Across Application Teams
+
+* Established myself as a reliable point of contact for individuals across different applications for deployment-related assistance.
+
+* Maintained a responsive and approachable working style, ensuring application teams received timely support.
+
+* Received positive feedback and kudos from application teams, reflecting the trust established through consistent support.
+
+### Demonstrated Initiative and a Continuous Improvement Mindset
+
+* Took ownership of the Terraform-based Route 53 Profile automation initiative, moving beyond the existing manual POC approach.
+
+* Proactively explored Cloud Optimizer to understand its functionality and identify potential areas for improvement.
+
+* Demonstrated willingness to take on unfamiliar technical challenges and contribute beyond immediate operational responsibilities.
+
+Overall Impact
+
+I have demonstrated people leadership through ownership, reliability, and a collaborative approach rather than formal managerial responsibilities. By being approachable, proactive, and accountable, I have helped build trust across teams and contributed to a supportive working environment. I want to continue developing these capabilities by taking greater ownership of cross-team initiatives and helping others grow through knowledge sharing and collaboration.
+
+### Development Areas
+
+### Continuing to Grow Through Broader Technical Ownership
+
+Since joining the organization, I have focused on understanding the existing technical environment, contributing to production activities, and taking ownership of infrastructure automation initiatives.
+
+In the coming year, I want to expand my responsibilities beyond operational support and develop into a more independent technical contributor who can drive initiatives end-to-end, identify improvement opportunities, and contribute to broader platform-level objectives.
+
+### What I'm Ready for Next
+
+I'm ready to:
+
+* Take end-to-end ownership of infrastructure automation initiatives, including completing and expanding the Route 53 Profile implementation.
+
+* Contribute more actively to cloud cost optimization by identifying and implementing enhancements in platforms such as Cloud Optimizer.
+
+* Take on more complex AWS infrastructure and DevOps engineering responsibilities involving Terraform, networking, automation, and CI/CD.
+
+* Participate more actively in technical design discussions and contribute to architectural decisions.
+
+* Take greater responsibility for coordinating technical activities across application and infrastructure teams.
+
+* Gradually develop into a technical resource who can guide and support other team members.
+
+### How I Plan to Get There
+
+* Deepen my expertise in AWS networking, Route 53, Terraform, and Infrastructure as Code best practices.
+
+* Develop a stronger understanding of Cloud Optimizer and contribute to meaningful functional and cost optimization enhancements.
+
+* Improve my troubleshooting and problem-solving capabilities by taking ownership of complex technical issues.
+
+* Focus on delivering initiatives with measurable business outcomes.
+
+* Continue learning emerging cloud technologies and automation practices.
+
+* Invest more time in technical documentation and knowledge sharing.
+
+### What I Need to Enable This Growth
+
+* Opportunities to take end-to-end ownership of initiatives involving broader technical scope.
+
+* Early involvement in architectural discussions and infrastructure design decisions.
+
+* Regular technical feedback and guidance to strengthen my design and decision-making capabilities.
+
+* Exposure to more complex cloud infrastructure, automation, and optimization challenges.
+
+* Opportunities to collaborate with different application teams and contribute to cross-team initiatives.
+
+Overall Intent
+
+My goal for the coming year is to grow from being a dependable DevOps engineer who supports operational activities into an independent technical contributor who can own initiatives end-to-end, drive automation and optimization, and influence technical decisions. I want to consistently deliver measurable business value while helping the team improve engineering efficiency, reliability, and operational maturity.
+
+### Goals (Optional)
+
+Goal 1: Infrastructure Automation and Standardization
+
+* Complete the Terraform-based Route 53 Profile implementation, including resolver endpoints, resolver rules, and cross-account sharing.
+
+* Establish reusable infrastructure provisioning patterns across production and non-production environments.
+
+* Identify additional opportunities to reduce manual infrastructure management.
+
+Goal 2: Cloud Cost Optimization and Platform Improvements
+
+* Develop a deeper understanding of the Cloud Optimizer platform and its existing architecture.
+
+* Identify and implement opportunities to improve resource scheduling and cloud utilization.
+
+* Contribute enhancements that improve application functionality and operational efficiency.
+
+Goal 3: Production Operational Excellence
+
+* Continue supporting reliable production deployments and application onboarding activities.
+
+* Strengthen production resource decommissioning practices through dependency analysis and risk assessment.
+
+* Identify opportunities to improve operational processes through automation and standardization.
+
+Goal 4: Technical Growth and Ownership
+
+* Take end-to-end ownership of complex technical initiatives.
+
+* Actively participate in architectural discussions and technical design decisions.
+
+* Improve knowledge sharing and support team members in resolving technical challenges.
+
+### Overall Comments
+
+Since joining in August, I have focused on quickly adapting to the team's technical environment, understanding existing processes, and contributing to both operational responsibilities and ongoing engineering initiatives.
+
+Despite 
